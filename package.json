@@ -1,7 +1,7 @@
 {
   "name": "reycode-baileys",
   "type": "module",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "description": "WhatsApp Multi-Device Library by ReyCodeDGTL",
   "keywords": [
     "reycode",
@@ -64,7 +64,9 @@
     "audio-decode": "^2.1.3",
     "jimp": "^1.6.1",
     "link-preview-js": "^3.0.0",
-    "sharp": "*"
+    "sharp": "*",
+    "baileys-voip": "^0.1.1",
+    "node-datachannel": "*"
   },
   "resolutions": {
     "ajv@npm:^6.12.4": "^6.14.0",
@@ -106,6 +108,12 @@
       "optional": true
     },
     "sharp": {
+      "optional": true
+    },
+    "baileys-voip": {
+      "optional": true
+    },
+    "node-datachannel": {
       "optional": true
     }
   },
